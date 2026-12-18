@@ -95,6 +95,7 @@ Partial Class EditSetting
         Me.SupportedTextbox.Multiline = True
         Me.SupportedTextbox.Name = "SupportedTextbox"
         Me.SupportedTextbox.ReadOnly = True
+        Me.SupportedTextbox.ScrollBars = System.Windows.Forms.ScrollBars.Vertical
         Me.SupportedTextbox.Size = New System.Drawing.Size(309, 44)
         Me.SupportedTextbox.TabIndex = 101
         '
